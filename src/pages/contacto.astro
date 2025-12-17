@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/header.astro';
+import Footer from '../components/footer.astro';
+---
+<Layout>
+    <Header />
+  <h1 class="text-4xl font-bold p-6">Contacto</h1>
+  <form class="p-6 flex flex-col gap-4" on:submit.prevent>
+    <input type="text" placeholder="Nombre" required class="border p-2 rounded"/>
+    <input type="email" placeholder="Email" required class="border p-2 rounded"/>
+    <input type="text" placeholder="Asunto" required class="border p-2 rounded"/>
+    <textarea placeholder="Mensaje" required class="border p-2 rounded"></textarea>
+    <button class="bg-gray-800 text-white py-2 px-4 rounded hover:bg-gray-700 transition">Enviar</button>
+  </form>
+  
+</Layout>

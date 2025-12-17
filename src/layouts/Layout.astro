@@ -1,0 +1,24 @@
+---
+import "../styles/global.css"; // Importa Tailwind
+import Footer from "../components/footer.astro";
+const { title = "PokeSale" } = Astro.props;
+import ModoOscuro from "../components/ModoOscuro.tsx";
+---
+
+<html lang="es" class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-50">
+  <head>  
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+  </head>
+  <body class="flex flex-col min-h-screen transition-colors duration-300">
+    <!-- Slot para contenido principal -->
+    <main class="flex-grow">
+      <slot />
+    </main>
+
+    <!-- Slot para footer o footer fijo -->
+    <slot name="footer" />
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,41 @@
+---
+import ModoOscuro from "../components/ModoOscuro.tsx";
+import { useState } from "react";
+---
+
+<header class="bg-gray-800 text-white shadow-md p-4 relative z-50">
+  <div class="flex justify-between items-center w-full">
+    <h2 class="text-3xl sm:text-5xl font-bold">PokeSale</h2>
+
+    <!-- Botón hamburguesa -->
+    <button
+      class="sm:hidden flex flex-col justify-center items-center w-8 h-8 space-y-1"
+      aria-label="Abrir menú"
+      onclick="document.getElementById('menu').classList.toggle('hidden')"
+    >
+      <span class="block w-8 h-0.5 bg-white"></span>
+      <span class="block w-8 h-0.5 bg-white"></span>
+      <span class="block w-8 h-0.5 bg-white"></span>
+    </button>
+
+    <!-- Menú -->
+    <nav id="menu" class="hidden flex-col sm:flex sm:flex-row sm:items-center absolute sm:static top-full left-0 w-full sm:w-auto bg-gray-800 sm:bg-transparent transition-all duration-300 z-0">
+      <ul class="flex flex-col sm:flex-row sm:space-x-4 items-start sm:items-center p-4 sm:p-0">
+        <li><a href="/" class="hover:text-gray-300 transition">Inicio</a></li>
+        <li><a href="/verCartas" class="hover:text-gray-300 transition">Cartas</a></li>
+        <li><a href="/ubicacion" class="hover:text-gray-300 transition">Ubicación</a></li>
+        <li><a href="/comunidad" class="hover:text-gray-300 transition">Comunidad</a></li>
+        <li><a href="/dashboard" class="hover:text-gray-300 transition">Dashboard</a></li>
+        <li class="mt-2 sm:mt-0">
+          <button class="relative bg-gray-700 hover:bg-gray-600 text-white px-3 py-1 rounded" id="btnCarrito">
+            🛒
+            <span class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs">0</span>
+          </button>
+        </li>
+        <li class="mt-2 sm:mt-0"><ModoOscuro client:load /></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+

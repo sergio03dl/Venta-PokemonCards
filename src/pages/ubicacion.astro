@@ -1,0 +1,12 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Mapa from '../components/mapa.astro';
+import Header from '../components/header.astro';
+import Footer from '../components/footer.astro';
+---
+
+<Layout>
+    <Header />
+  <h1 class="text-4xl font-bold p-6">Ubicación</h1>
+  <Mapa client:visible />
+</Layout>
